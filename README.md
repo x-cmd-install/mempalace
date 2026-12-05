@@ -14,7 +14,7 @@ x install mempalace
 
 ## Code insight
 
-Total: **556,948** lines of code across **595** files in the top 5 languages.
+Total: **557,069** lines of code across **595** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,27 +33,27 @@ Total: **556,948** lines of code across **595** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.12.0` (2026-11-12)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-04
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 60,809 · **Forks**: 7,686 · **Open issues**: 996 · **Contributors**: 196
+- **Stars**: 60,819 · **Forks**: 7,683 · **Open issues**: 998 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 1021 · **Open PRs**: 454 · **Closed issues**: 615 · **Open issues**: 381 · **Commits**: 2724
+- **Releases**: 20 · **Merged PRs**: 1022 · **Open PRs**: 462 · **Closed issues**: 692 · **Open issues**: 306 · **Commits**: 2725
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 57 | 48 | 14 | 30 | 94 |
-| last60d | 2026-10-05 | 2 | 220 | 79 | 43 | 47 | 372 |
-| 90d | 2026-09-05 | 3 | 318 | 121 | 83 | 71 | 506 |
-| last180d | 2026-06-07 | 10 | 583 | 224 | 221 | 173 | 945 |
-| 360d | 2025-12-09 | 20 | 1021 | 453 | 615 | 381 | 1806 |
-| last720d | 2024-12-14 | 20 | 1021 | 453 | 615 | 381 | 2724 |
+| 30d | 2026-11-05 | 1 | 56 | 56 | 17 | 28 | 95 |
+| last60d | 2026-10-06 | 2 | 216 | 86 | 46 | 45 | 373 |
+| 90d | 2026-09-06 | 3 | 319 | 129 | 87 | 65 | 507 |
+| last180d | 2026-06-08 | 10 | 577 | 232 | 241 | 149 | 946 |
+| 360d | 2025-12-10 | 20 | 1022 | 461 | 692 | 306 | 1807 |
+| last720d | 2024-12-15 | 20 | 1022 | 461 | 692 | 306 | 2725 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for mempalace lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:42:51Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:26:22Z._
