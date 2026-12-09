@@ -38,22 +38,22 @@ Total: **560,714** lines of code across **604** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 60,874 · **Forks**: 7,691 · **Open issues**: 1,003 · **Contributors**: 199
+- **Stars**: 60,885 · **Forks**: 7,689 · **Open issues**: 1,005 · **Contributors**: 199
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 1037 · **Open PRs**: 455 · **Closed issues**: 697 · **Open issues**: 306 · **Commits**: 2740
+- **Releases**: 20 · **Merged PRs**: 1037 · **Open PRs**: 462 · **Closed issues**: 698 · **Open issues**: 307 · **Commits**: 2740
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 61 | 52 | 17 | 30 | 78 |
-| last60d | 2026-10-09 | 2 | 217 | 79 | 46 | 46 | 356 |
-| 90d | 2026-09-09 | 3 | 322 | 119 | 85 | 65 | 464 |
-| last180d | 2026-06-11 | 10 | 585 | 221 | 235 | 149 | 915 |
-| 360d | 2025-12-13 | 20 | 1037 | 454 | 697 | 306 | 1822 |
-| last720d | 2024-12-18 | 20 | 1037 | 454 | 697 | 306 | 2740 |
+| 30d | 2026-11-09 | 1 | 51 | 55 | 18 | 31 | 78 |
+| last60d | 2026-10-10 | 2 | 215 | 84 | 47 | 46 | 356 |
+| 90d | 2026-09-10 | 3 | 320 | 125 | 86 | 66 | 464 |
+| last180d | 2026-06-12 | 10 | 580 | 227 | 234 | 149 | 915 |
+| 360d | 2025-12-14 | 20 | 1037 | 461 | 698 | 307 | 1822 |
+| last720d | 2024-12-19 | 20 | 1037 | 461 | 698 | 307 | 2740 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for mempalace lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:22:56Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:22:13Z._
