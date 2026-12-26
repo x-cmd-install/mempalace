@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2951024,
       "digest": "sha256:06d7c6f31544623dc40c5d8d07f743d7c377044b318077f78d614107c116c13b",
-      "download_count": 3,
+      "download_count": 13,
       "created_at": "2026-12-25T05:20:33Z",
       "updated_at": "2026-12-25T05:20:34Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace-native-linux-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2331552,
       "digest": "sha256:a4222281746ec3e48205bcc5dec7fb48dd5858e5a4b30097b4749790cf4abb0e",
-      "download_count": 3,
+      "download_count": 15,
       "created_at": "2026-12-25T05:20:33Z",
       "updated_at": "2026-12-25T05:20:37Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace-native-macos"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2240000,
       "digest": "sha256:b28939a8f88d1e43fa4f5ef23bdb4ba7cbe0b1e87cca1747b2c9f00d8ef012c7",
-      "download_count": 4,
+      "download_count": 22,
       "created_at": "2026-12-25T05:20:33Z",
       "updated_at": "2026-12-25T05:20:34Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace-native-windows-amd64.exe"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1144946,
       "digest": "sha256:5a4f1eb8450af2d12d5386b3745ebb6733678c7c0027750fe27c68451cdae828",
-      "download_count": 3,
+      "download_count": 15,
       "created_at": "2026-12-25T05:20:33Z",
       "updated_at": "2026-12-25T05:20:34Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace_native_core-3.12.1-cp310-abi3-macosx_10_12_x86_64.whl"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1090868,
       "digest": "sha256:534ad0be3403734cdd9793a4692ee0d0773fc7fee5bfa0de4c61ed93ab1d4f11",
-      "download_count": 3,
+      "download_count": 15,
       "created_at": "2026-12-25T05:20:33Z",
       "updated_at": "2026-12-25T05:20:37Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace_native_core-3.12.1-cp310-abi3-macosx_11_0_arm64.whl"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1066254,
       "digest": "sha256:0abe458b3ccf90d95ecd25974b7a1ed025d3be087d55de14070a1a7a9cceaa18",
-      "download_count": 3,
+      "download_count": 15,
       "created_at": "2026-12-25T05:20:34Z",
       "updated_at": "2026-12-25T05:20:35Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace_native_core-3.12.1-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1371878,
       "digest": "sha256:f12805a298a30356a2b6949043d1ccaa1b09a85feb12a85a5948512afcb685f9",
-      "download_count": 3,
+      "download_count": 16,
       "created_at": "2026-12-25T05:20:34Z",
       "updated_at": "2026-12-25T05:20:37Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace_native_core-3.12.1-cp310-abi3-manylinux_2_34_x86_64.whl"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1053546,
       "digest": "sha256:62853d1aee6e6a0497f1ec565d1229af889b2d8ac480856e3d17579443ad6c20",
-      "download_count": 3,
+      "download_count": 16,
       "created_at": "2026-12-25T05:20:34Z",
       "updated_at": "2026-12-25T05:20:35Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace_native_core-3.12.1-cp310-abi3-win_amd64.whl"
@@ -327,5 +327,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/MemPalace/mempalace/tarball/v3.12.1",
   "zipball_url": "https://api.github.com/repos/MemPalace/mempalace/zipball/v3.12.1",
-  "body": "MemPalace 3.12.1 fixes new installs. 3.12.0 set no upper limit on `tokenizers`, so on Python 3.11 and newer a fresh install picks tokenizers 1.0, and every command that embeds text fails, including mining and search. Nothing else changes from 3.12.0.\n\n### Bug fixes\n\n- **New installs can mine and search again.** tokenizers 1.0 removed `Tokenizer.enable_truncation` and `Tokenizer.enable_padding`, which both chromadb's MiniLM embedder and the EmbeddingGemma path call. The dependency is now `tokenizers>=0.15,<1`. ([#3236](https://github.com/MemPalace/mempalace/issues/3236), [#3177](https://github.com/MemPalace/mempalace/pull/3177))\n\n### Do I need this?\n\nIf mining or search fails with `'tokenizers.Tokenizer' object has no attribute 'enable_truncation'`, upgrading to 3.12.1 repairs the install:\n\n```bash\nuv tool upgrade mempalace        # if you installed with uv\npip install --upgrade mempalace  # if you installed with pip\n```\n\nAn install that already works does not need any other step.\n\n**Full changelog**: https://github.com/MemPalace/mempalace/compare/v3.12.0...v3.12.1\n"
+  "body": "MemPalace 3.12.1 fixes new installs. 3.12.0 set no upper limit on `tokenizers`, so on Python 3.11 and newer a fresh install picks tokenizers 1.0, and every command that embeds text fails, including mining and search. Nothing else changes from 3.12.0.\n\n### Bug fixes\n\n- **New installs can mine and search again.** tokenizers 1.0 removed `Tokenizer.enable_truncation` and `Tokenizer.enable_padding`, which both chromadb's MiniLM embedder and the EmbeddingGemma path call. The dependency is now `tokenizers>=0.15,<1`. ([#3236](https://github.com/MemPalace/mempalace/issues/3236), [#3177](https://github.com/MemPalace/mempalace/pull/3177))\n\n### Do I need this?\n\nIf mining or search fails with `'tokenizers.Tokenizer' object has no attribute 'enable_truncation'`, upgrading to 3.12.1 repairs the install:\n\n```bash\nuv tool upgrade mempalace        # if you installed with uv\npip install --upgrade mempalace  # if you installed with pip\n```\n\nAn install that already works does not need any other step.\n\n**Full changelog**: https://github.com/MemPalace/mempalace/compare/v3.12.0...v3.12.1\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/MemPalace/mempalace/releases/496963741/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 1,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
