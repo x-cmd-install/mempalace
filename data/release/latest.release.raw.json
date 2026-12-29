@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2331552,
       "digest": "sha256:a4222281746ec3e48205bcc5dec7fb48dd5858e5a4b30097b4749790cf4abb0e",
-      "download_count": 20,
+      "download_count": 21,
       "created_at": "2026-12-25T05:20:33Z",
       "updated_at": "2026-12-25T05:20:37Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace-native-macos"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2240000,
       "digest": "sha256:b28939a8f88d1e43fa4f5ef23bdb4ba7cbe0b1e87cca1747b2c9f00d8ef012c7",
-      "download_count": 38,
+      "download_count": 40,
       "created_at": "2026-12-25T05:20:33Z",
       "updated_at": "2026-12-25T05:20:34Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace-native-windows-amd64.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1371878,
       "digest": "sha256:f12805a298a30356a2b6949043d1ccaa1b09a85feb12a85a5948512afcb685f9",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-25T05:20:34Z",
       "updated_at": "2026-12-25T05:20:37Z",
       "browser_download_url": "https://github.com/MemPalace/mempalace/releases/download/v3.12.1/mempalace_native_core-3.12.1-cp310-abi3-manylinux_2_34_x86_64.whl"
