@@ -14,15 +14,15 @@ x install mempalace
 
 ## Code insight
 
-Total: **600,377** lines of code across **720** files in the top 5 languages.
+Total: **600,657** lines of code across **720** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 334,794 | 0 | 1 | 38 |
-| Python | 252,109 | 13,720 | 45,248 | 649 |
+| Python | 252,352 | 13,728 | 45,283 | 649 |
 | Rust | 4,632 | 85 | 396 | 10 |
-| JavaScript | 3,103 | 80 | 73 | 5 |
-| Sh | 1,860 | 1,204 | 237 | 18 |
+| JavaScript | 3,139 | 80 | 75 | 5 |
+| Sh | 1,861 | 1,204 | 237 | 18 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **600,377** lines of code across **720** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.12.1` (2026-12-25)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 61,229 · **Forks**: 7,725 · **Open issues**: 1,034 · **Contributors**: 231
+- **Stars**: 61,258 · **Forks**: 7,727 · **Open issues**: 1,035 · **Contributors**: 231
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 1121 · **Open PRs**: 367 · **Closed issues**: 797 · **Open issues**: 237 · **Commits**: 3075
+- **Releases**: 21 · **Merged PRs**: 1122 · **Open PRs**: 372 · **Closed issues**: 797 · **Open issues**: 238 · **Commits**: 3077
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 87 | 129 | 18 | 22 | 188 |
-| last60d | 2026-11-02 | 2 | 153 | 160 | 44 | 44 | 292 |
-| 90d | 2026-10-03 | 3 | 315 | 180 | 76 | 58 | 572 |
-| last180d | 2026-07-05 | 9 | 598 | 249 | 243 | 123 | 962 |
-| 360d | 2026-01-06 | 21 | 1121 | 367 | 797 | 237 | 2008 |
-| last720d | 2025-01-11 | 21 | 1121 | 367 | 797 | 237 | 3075 |
+| 30d | 2026-12-03 | 1 | 85 | 134 | 16 | 23 | 189 |
+| last60d | 2026-11-03 | 2 | 154 | 163 | 42 | 44 | 293 |
+| 90d | 2026-10-04 | 3 | 316 | 185 | 76 | 59 | 573 |
+| last180d | 2026-07-06 | 9 | 597 | 250 | 240 | 124 | 963 |
+| 360d | 2026-01-07 | 21 | 1122 | 372 | 797 | 238 | 2009 |
+| last720d | 2025-01-12 | 21 | 1122 | 372 | 797 | 238 | 3077 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for mempalace lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:06:14Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:25:41Z._
